@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html lang="en" dir="ltr">
+	<head>
+		<meta charset="utf-8">
+		<title>Diabetes Predictor</title>
+	<style>
+html { width: 100%; height:100%; overflow:hidden; }
+
+body { 
+	width: 100%;
+	height:100%;
+	background: #FBF6D9;
+	color: #Fdd017;
+	font-size: 18px;
+	text-align:center;
+	letter-spacing:1.2px;
+	
+}
+.results{
+ margin-top:150px;
+}
+	</style>	
+	</head>
+
+    <body>
+    	<div class="container">
+  			<div class="alert alert-success">
+    			<strong>Successfully Predcted!</strong>
+  			</div>
+		<div class="results">
+			{% if prediction==1 %}
+				<h1>Prediction: <span class='danger'>Opps! You have DIABETES.</span></h1>
+				<img class="gif" src="{{ url_for('static', filename='diabetes.webp') }}" alt="Diabetes Image">
+			{% elif prediction==0 %}
+				<h1>Prediction: <span class='safe'>Wow ! You DON'T have diabetes.</span></h1>
+				<img class="gif1" src="{{ url_for('static', filename='no-diabetes.webp') }}" alt="Not Diabetes Image">
+			{% endif %}
+		</div>
+		</div>
+	</body>
+</html>

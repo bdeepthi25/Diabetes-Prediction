@@ -1,0 +1,24 @@
+# Diabetes Prediction Using Machine Learning Techniques
+
+->Install python latest version(3.9.5)
+  https://www.python.org/ftp/python/3.9.5/python-3.9.5-amd64.exe
+
+->Install the moduldes:
+  pandas, numpy, seaborn, sklearn, xgboost, flask and pickle
+
+->Files Details
+  DataSet - diabetes.csv
+  Machine Learning Model Code - MLModel
+  Images used - static folder
+  Html codes - templates folder
+  Deploying the web application - app.py
+  Pickle file - Model.pkl 
+
+->Implementation
+  Download and extract all the files.
+  Open Command Prompt
+  If virtual environment is not created follow below steps
+  1. pip install virtualenv
+  2. venv\Scripts\activate
+  3. pip install requirements.txt
+  Running the file --> python app.py
